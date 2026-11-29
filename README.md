@@ -12,20 +12,20 @@ Python Programming (MCA411-2), Component 3, built with Streamlit and Matplotlib.
   Every chart and KPI updates when a filter changes.
 
 ## Charts used
-| Chart | Syllabus (U4-T1) | What it answers |
-|-------|------------------|-----------------|
-| Line | yes | How do alerts change over time? |
-| Pie | yes | Which attack types are most common? |
-| Bar | yes | Which department / user group has the most alerts? |
-| Stem | yes | Which hours of the day are busiest? |
-| Histogram | yes | How are resolution times spread out? |
-| Violin | yes | How does resolution time differ by severity? |
-| Scatter | yes | Do many failed logins go with many attempts? |
-| 3D scatter / 3D bars | yes | Three variables at once |
-| Stacked area | extra | How does each attack type add up to the total? |
-| Heatmap | extra | Which weekday and hour have the most attacks? |
+| Chart | What it answers |
+|-------|-----------------|
+| Line | How do alerts change over time? |
+| Pie | Which attack types are most common? |
+| Bar | Which department / user group has the most alerts? |
+| Stem | Which hours of the day are busiest? |
+| Histogram | How are resolution times spread out? |
+| Violin | How does resolution time differ by severity? |
+| Scatter | Do many failed logins go with many attempts? |
+| 3D scatter / 3D bars | Three variables at once |
+| Stacked area | How does each attack type add up to the total? |
+| Heatmap | Which weekday and hour have the most attacks? |
 
-## Streamlit features (U4-T2)
+## Streamlit features 
 Markdown, title/caption, metric, dataframe, info/warning messages, sidebar, columns, tabs,
 containers, input widgets (date_input, multiselect, select_slider, slider, radio, toggle, text_input),
 download_button, caching (`st.cache_data`) and a self-refreshing fragment (`st.fragment`).
@@ -50,4 +50,4 @@ data_gen.py     creates the dataset
 ```
 
 ## Deployment
-Deployed on Streamlit Community Cloud: <add your app link here>
+Deployed on Streamlit Community Cloud: <https://campusshield-y9ilw7wrvnj4mulob59tbq.streamlit.app/>
