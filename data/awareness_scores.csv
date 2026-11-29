@@ -1,0 +1,9 @@
+department,users_tested,avg_quiz_score,phish_click_rate
+MCA,82,66.1,8.8
+MBA,54,54.3,31.6
+BCA,65,69.6,25.7
+BBA,89,66.4,16.7
+Law,56,73.6,19.3
+Engineering,100,78.8,27.8
+Library,62,61.6,17.8
+Admin Office,67,77.5,20.6
